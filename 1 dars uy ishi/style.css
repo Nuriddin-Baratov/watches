@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hammasi {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.qsoz {
+    display: flex;
+    margin-left: 30px;
+    color: #054C73;
+    font-size: 34px;
+    font-weight: 700;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.wsoz {
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    justify-content: end;
+    gap: 60px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.ikki {
+    padding: 100px;
+    background-image: url('https://media.istockphoto.com/id/1147156390/ru/%D1%84%D0%BE%D1%82%D0%BE/%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F-%D1%80%D0%BE%D1%82%D0%B0%D0%BD%D0%B3%D0%B0-%D1%81%D0%B0%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BC%D0%B5%D0%B1%D0%B5%D0%BB%D0%B8-%D0%BD%D0%B0%D0%B1%D0%BE%D1%80-%D1%81-%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0%D0%BC%D0%B8-%D0%B8-%D1%81%D1%82%D0%BE%D0%BB%D0%BE%D0%BC-%D0%B2-%D1%84%D0%BE%D0%BD%D0%BE%D0%B2%D0%BE%D0%BC-%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B5.jpg?s=612x612&w=0&k=20&c=2Se5KqM5zcoZiuqr1w_9Sius7RBqkr4UZWX5hAsFPAE=');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.esoz {
+    padding: 40px;
+    margin-left: 500px;
+    margin-top: 150px;
+    background-color: #DFE9F4;
+    width: 643px;
+    border-radius: 10px;
+}
+
+.rsoz {
+    color: #054C73;
+    font-size: 52px;
+    font-weight: 700;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+button {
+    text-decoration: none;
+    background-color: #054C73;
+    color: white;
+    padding: 18px 60px;
+    border-radius: 50px;
+}
+
+.uch {
+    background-color: #F2F5FF;
+}
+
+.uch img {
+    margin-left: 150px;
+}
+
+.tor h2 {
+    margin-top: 60px;
+}
+
+.tor img {
+    margin-left: 130px;
+}
+
+.besh {
+    display: flex;
+    background-color: #F2F5FF;
+}
+
+.tsoz {
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.ysoz {
+    margin-top: 300px;
+    margin-left: 200px;
+}
+
+.besh img {
+    display: flex;
+    justify-content: end;
+    margin-left: 200px;
+}
+
+.usoz {
+    display: inline-block;
+    gap: 60px;
+}
+
+.usoz p {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.isoz {
+    color: gray;
+    font-size: 18px;
+    font-weight: 100;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.osoz {
+    background-color: #03344F;
+    display: flex;
+}
+
+.osoz p {
+    margin-top: 90px;
+    margin-left: 40px;
+}
+
+.psoz {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.asoz {
+    color: gray;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.ssoz {
+    display: flex;
+}

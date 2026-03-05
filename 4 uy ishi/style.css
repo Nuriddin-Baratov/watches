@@ -1,0 +1,59 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    width: 300px;
+    height: 300px;
+
+    background-color: green;
+    transition: background 0.4s linear;
+    background-position: bottom right;
+
+    background-image: linear-gradient(aqua, yellow, pink);
+}
+
+.box img {
+    background-image: ("https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/330px-FullMoon2010.jpg");
+    background-position: top;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    width: 100px;
+    height: 100px;
+
+
+    animation-name: moon;
+    animation-duration: 4s;
+    animation-delay: 2s;
+    animation-iteration-count: 3;
+}
+
+.box2 {
+    width: 300px;
+    height: 300px;
+
+    background-color: aqua;
+
+    background-image: linear-gradient(to left top, rgb(86, 155, 86), #6213d7, #dc530e);
+}
+
+@keyframes moon {
+    0% {}
+
+    25% {
+        transform: translate(200px) rotate(20turn);
+        background-image: url("https://cdn.mos.cms.futurecdn.net/v2/t:0,l:125,cw:750,ch:563,q:80,w:750/mzvdREkye2SgLCAqAme7fY.jpg");
+    }
+
+    50% {
+        transition: translateX(200px) translateY(200px) rotate(20turn);
+        background-image: url("https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001435/GSFC_20171208_Archive_e001435~large.jpg?w=1920&h=1920&fit=clip&crop=faces%2Cfocalpoint");
+    }
+
+    75% {
+        transform: translateX(0) translateY(200px) rotate(20turn);
+    }
+}

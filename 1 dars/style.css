@@ -1,0 +1,33 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.tittle {
+    background-color: aqua;
+}
+
+.tittle:hover {
+    background-color: brown;
+    color: white;
+    text-align: center;
+    transition: all 2s linear;
+}
+
+.box {
+    width: 300px;
+    height: 300px;
+    background-image: url('https://cdn.shopify.com/s/files/1/1846/4053/products/bmw_6_600x.png?v=1533004656?odnHeight=117&odnWidth=117&odnBg=FFFFFF');
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+.box:hover {
+    border-radius: 1000px;
+    background-image: url('https://img.freepik.com/premium-photo/bmw-logo-is-black-background_1189726-8696.jpg');
+    background-size: cover;
+    background-position: center;
+    transition: all 3s linear;
+}
+

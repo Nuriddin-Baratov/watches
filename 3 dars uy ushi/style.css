@@ -1,0 +1,145 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 1248px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 392px;
+    border-radius: 32px;
+    position: relative;
+}
+
+.tour-wrapper {
+    display: flex;
+    gap: 30px;
+}
+
+.card-image {
+    border-radius: 32px;
+    box-shadow: 5px 5px 10px black;
+    box-shadow: 0 0 10px rgba(161, 232, 7, 0.323);
+}
+
+.card-rate {
+    border-radius: 50px;
+    color: #F09814;
+    background-color: white;
+
+    position: absolute;
+    top: 22px;
+    left: 25px;
+    width: 70px;
+}
+
+.card-like-btn {
+    border: none;
+    border-radius: 1000px;
+    background-color: white;
+
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    top: 20px;
+    right: 20px;
+}
+
+.card-like-btn:hover {
+    background-color: rgb(225, 49, 49);
+    transition: all 1s;
+}
+
+.tour-comment {
+    border-radius: 30px;
+    width: 392px;
+    height: 130px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 5px 5px 10px black;
+    box-shadow: 0 0 10px rgba(212, 19, 19, 1.5);
+   
+
+    position: absolute;
+    top: 280px;
+}
+
+.tour h2 {
+    left: 20px;
+}
+
+.tour-booking {
+    top: 8px;
+    color: #737373;
+}
+
+
+.tour-price b {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.booking {
+    background-color: #E4E6E8;
+    width: 104px;
+    height: 40px;
+    border-radius: 50px;
+    border: none;
+
+    position: absolute;
+    bottom: 10px;
+    right: 32px;
+}
+
+.card-rate-btn {
+    border-radius: 50px;
+    color: #3DC262;
+    background-color: white;
+
+    position: absolute;
+    top: 22px;
+    left: 25px;
+    width: 70px;
+}
+
+.card-2{
+    width: 288px;
+    border-radius: 24px ;
+    background-color: #ffffff;
+
+    position: relative;
+
+    box-shadow: 5px 5px 10px black;
+    box-shadow: 0 0 10px rgba(212, 19, 19, 1.5);
+}
+.wrapper{
+    display: flex;
+    gap: 30px;
+}
+.card-image-2{
+    margin-top: 16px;
+    margin-left: 16px;
+    border-radius: 20px;
+}
+.card-2-comment{
+    margin-left: 16px;
+}
+.card-2-button{
+    border: none;
+    border-radius: 1000px;
+    background-color: #F2F4F6;
+
+    position: absolute;
+    border-radius: 13.5px;
+    width: 27px;
+    height: 27px;
+    top: 145.31px;
+    left: 245px;
+}
+.wrapper-2{
+    display: flex;
+    gap: 30px;
+}
